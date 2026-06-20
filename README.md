@@ -50,10 +50,10 @@ Kafka-based streaming ML pipeline with Prometheus and Grafana monitoring.
 ## Connect With Me
 
 LinkedIn:
-www.linkedin.com/in/bhaskar413
+https://www.linkedin.com/in/bhaskar413
 
 GitHub:
-github.com/bbkm8481-collab
+https://github.com/bbkm8481-collab
 
 Email:
 bbkm8481@gmail.com
