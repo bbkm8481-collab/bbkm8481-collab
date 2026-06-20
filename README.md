@@ -1,16 +1,59 @@
-## Hi there 👋
+# Hi, I'm Bhaskar Bhukya 👋
 
-<!--
-**bbkm8481-collab/bbkm8481-collab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+- Software Performance Engineer at EdgeVerve Systems (Infosys Finacle)
+- 3+ years of experience in Performance Engineering, DevOps, MLOps and Cloud Engineering
+- M.Tech in AI & Data Science, IIT Patna
+- B.Tech in Civil Engineering, NIT Meghalaya
+- Google Cloud Professional Cloud Architect, Data Engineer and DevOps Engineer Certified
 
-Here are some ideas to get you started:
+## Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### MLOps & AI
+- MLflow
+- LangChain
+- RAG
+- FAISS
+- FastAPI
+- Python
+
+### DevOps & Cloud
+- Docker
+- Kubernetes
+- Jenkins
+- Terraform
+- AWS
+- GCP
+
+### Monitoring
+- Prometheus
+- Grafana
+- Dynatrace
+
+## Featured Projects
+
+### Loan MLOps Pipeline
+End-to-end MLOps pipeline using MLflow, Jenkins, Docker, Kubernetes and GCP.
+
+### Production RAG API
+Production-ready RAG API using LangChain, FAISS, FastAPI and Docker.
+
+### Real-Time MLOps
+Kafka-based streaming ML pipeline with Prometheus and Grafana monitoring.
+
+## Certifications
+- Google Cloud Professional Cloud Architect
+- Google Cloud Professional Data Engineer
+- Google Cloud Professional DevOps Engineer
+- Google Cloud Associate Cloud Engineer
+
+## Connect With Me
+
+LinkedIn:
+www.linkedin.com/in/bhaskar413
+
+GitHub:
+github.com/bbkm8481-collab
+
+Email:
+bbkm8481@gmail.com
