@@ -2,7 +2,7 @@
 
 ## About Me
 - Software Performance Engineer at EdgeVerve Systems (Infosys Finacle)
-- 3+ years of experience in Performance Engineering, DevOps, MLOps and Cloud Engineering
+- 3.8 years of experience in Performance Engineering, DevOps, MLOps and Cloud Engineering
 - M.Tech in AI & Data Science, IIT Patna
 - B.Tech in Civil Engineering, NIT Meghalaya
 - Google Cloud Professional Cloud Architect, Data Engineer and DevOps Engineer Certified
