@@ -1,7 +1,7 @@
 # Hi, I'm Bhaskar Bhukya 👋
 
 ## About Me
-- Software Performance Engineer at EdgeVerve Systems (Infosys Finacle)
+- MLOps & Data Engineer at EdgeVerve Systems (Infosys Finacle)
 - 5+ years of experience in Performance Engineering, DevOps, MLOps and Cloud Engineering
 - M.Tech in AI & Data Science, IIT Patna
 - B.Tech in Civil Engineering, NIT Meghalaya
