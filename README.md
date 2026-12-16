@@ -2,7 +2,7 @@
 
 ## About Me
 - MLOps & Data Engineer at EdgeVerve Systems (Infosys Finacle)
-- 5+ years of experience in AI Engineering, DevOps, MLOps and Cloud Engineering
+- 5+ years of experience in AI Engineering, LLMOps, MLOps and Cloud Engineering
 - M.Tech in AI & Data Science, IIT Patna
 - B.Tech in Civil Engineering, NIT Meghalaya
 - Google Cloud Professional Cloud Architect, Data Engineer and DevOps Engineer Certified
